@@ -3685,3 +3685,42 @@ html {
   }
 }
 
+/* =========================================
+   Homepage Hero - Spacing & Button Contrast
+   ========================================= */
+
+/* Reduce the excessive gap below navigation */
+.hero.hero--academic {
+  margin-top: -60px !important;
+  padding-top: 96px !important;
+}
+
+/* Primary button: Contact Me */
+.hero__academic-actions .button--primary {
+  background: #1F4E79 !important;
+  border: 2px solid #1F4E79 !important;
+  color: #FFFFFF !important;
+}
+
+/* Secondary button: View CV */
+.hero__academic-actions .button:not(.button--primary) {
+  background: rgba(255, 255, 255, .35) !important;
+  border: 2px solid #1F4E79 !important;
+  color: #1F4E79 !important;
+  font-weight: 600 !important;
+}
+
+/* Hover effect */
+.hero__academic-actions .button:not(.button--primary):hover {
+  background: #1F4E79 !important;
+  color: #FFFFFF !important;
+}
+
+/* Mobile spacing */
+@media (max-width: 700px) {
+  .hero.hero--academic {
+    margin-top: -30px !important;
+    padding-top: 65px !important;
+  }
+}
+
