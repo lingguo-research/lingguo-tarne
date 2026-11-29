@@ -4229,4 +4229,105 @@ body.home #scholarships .scholarship-card p {
     padding: 22px;
   }
 }
+/* =========================================
+   HOMEPAGE BLOG — Three White Article Cards
+   ========================================= */
 
+/* Three-column layout */
+#blog .section-blog .row.grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 !important;
+}
+
+/* Individual article cards */
+#blog .home-blog-card {
+  width: 100%;
+  min-height: 260px;
+  margin: 0 !important;
+  padding: 28px 26px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  background: #FFFFFF !important;
+  border: 1px solid #DFE6EE;
+  border-radius: 14px;
+
+  box-shadow: 0 4px 16px rgba(31, 78, 121, 0.05);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    border-color .2s ease;
+}
+
+/* Hover effect */
+#blog .home-blog-card:hover {
+  transform: translateY(-4px);
+  border-color: #B8CCDF;
+  box-shadow: 0 10px 26px rgba(31, 78, 121, 0.10);
+}
+
+/* Tags */
+#blog .home-blog-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+#blog .home-blog-card__tags span {
+  display: inline-block;
+  padding: 7px 13px;
+
+  background: #F0F3F7;
+  border-radius: 20px;
+
+  color: #263445;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* Article title */
+#blog .home-blog-card__title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.5;
+  font-weight: 650;
+}
+
+#blog .home-blog-card__title a {
+  color: #28577F !important;
+  text-decoration: none !important;
+}
+
+#blog .home-blog-card__title a:hover {
+  color: #173B5E !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  #blog .section-blog .row.grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  #blog .section-blog .row.grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  #blog .home-blog-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  #blog .home-blog-card__title {
+    font-size: 20px;
+  }
+}
