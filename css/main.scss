@@ -3839,3 +3839,56 @@ body {
   background: #FFFFFF !important;
 }
 
+/* =========================================
+   BRAND GRADIENT - HOMEPAGE ONLY
+   ========================================= */
+
+:root {
+  --brand-gradient: linear-gradient(
+    110deg,
+    #FFF5E6 0%,
+    #EEF3E5 34%,
+    #E4F0F3 67%,
+    #EEEAF8 100%
+  );
+}
+
+/* Homepage navigation background */
+body.home .header {
+  background: var(--brand-gradient) !important;
+}
+
+/* Homepage About hero */
+body.home .hero.hero--academic {
+  background: var(--brand-gradient) !important;
+}
+
+/* All other page headers: light blue, no gradient */
+.academic-page-hero {
+  background: #EAF1F8 !important;
+}
+
+/* All detail page content: white */
+.page__content {
+  background: #FFFFFF;
+}
+
+/* Remove gradients from other sections */
+#research,
+#publications,
+#teaching,
+#talks,
+#experience,
+#scholarships,
+#blog,
+#services,
+#cv {
+  background-image: none !important;
+}
+
+/* Footer: solid deep navy */
+.footer {
+  background: #173B5E !important;
+  background-image: none !important;
+}
+
