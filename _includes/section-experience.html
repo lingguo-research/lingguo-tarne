@@ -1,71 +1,164 @@
-<!-- begin experience section -->
-<section class="section experience-section">
+<!-- begin teaching and experience section -->
+<section class="section experience-section" id="teaching">
   <div class="container">
-    <div class="experience-grid">
 
-      <!-- Teaching & Training -->
-      <div class="experience-card">
-        <h2 class="experience-card__title">Teaching & Training</h2>
+    <!-- Teaching & Training -->
+    <div class="teaching-section">
+      <span class="research-projects__eyebrow">Teaching</span>
+      <h2 class="research-projects__title">Teaching &amp; Training</h2>
 
-        <p class="experience-card__intro">
-          Sharing knowledge and practical skills in software measurement and estimation.
-        </p>
+      <p>
+        My teaching and professional training activities focus on software
+        measurement, COSMIC functional size measurement, software estimation,
+        and related software engineering practices.
+      </p>
 
-        <div class="experience-item">
-          <h3>Professional COSMIC Training</h3>
-          <p>Delivering professional training courses in COSMIC functional size measurement.</p>
+      <div class="experience-grid">
+
+        <div class="experience-card">
+          <h3 class="experience-card__title">Professional COSMIC Training</h3>
+          <p>
+            I have delivered professional COSMIC training to practitioners
+            from organizations including Shanghai Stock Exchange Technology,
+            Shanghai Futures Information Technology, PwC China, GAC Toyota,
+            Ping An Bank, Wuhan Rural Commercial Bank, Beijing Teamsun,
+            NSFOCUS, Ningbo Bank, and China Mobile.
+          </p>
         </div>
 
-        <div class="experience-item">
-          <h3>6 Free Online Open Classes</h3>
-          <p>More than 1,000 participants.</p>
+        <div class="experience-card">
+          <h3 class="experience-card__title">Online Courses</h3>
+          <p>
+            I delivered multiple online courses on software measurement
+            and COSMIC, with more than <strong>1,000 participants</strong>.
+          </p>
         </div>
 
-        <div class="experience-item">
-          <h3>20+ Online Training Sessions</h3>
-          <p>More than 200 participants through two online training programs.</p>
+        <div class="experience-card">
+          <h3 class="experience-card__title">Online Training Programs</h3>
+          <p>
+            I delivered more than <strong>20 training sessions</strong>
+            through two online training programs, reaching more than
+            <strong>200 participants</strong>.
+          </p>
         </div>
 
-        <div class="experience-item">
-          <h3>Professional Course Video Development</h3>
-          <p>Collaborated on the development of professional online course materials and videos.</p>
+        <div class="experience-card">
+          <h3 class="experience-card__title">Professional Course Development</h3>
+          <p>
+            I have also collaborated on the development and production
+            of professional online course materials and instructional videos.
+          </p>
         </div>
 
-        <a href="{{ '/teaching/' | relative_url }}" class="experience-link">
-          View Teaching &amp; Training →
-        </a>
       </div>
 
+      <!-- Training Photos -->
+      <h3 class="experience-card__title">Training Photos</h3>
 
-      <!-- Professional Experience -->
-      <div class="experience-card">
-        <h2 class="experience-card__title">Professional Experience</h2>
+      <div class="training-gallery">
 
-        <p class="experience-card__intro">
-          Around 10 years of industry experience in software measurement, estimation, consulting, and project management.
-        </p>
+        <figure class="training-photo training-photo--poster">
+          <a href="{{ '/images/teaching/online-training-2022.jpg' | relative_url }}"
+             class="training-poster-link">
+            <img
+              src="{{ '/images/teaching/online-training-2022.jpg' | relative_url }}"
+              alt="Online COSMIC Training, 2022">
+          </a>
+          <figcaption>Online COSMIC Training, 2022</figcaption>
+        </figure>
 
-        <div class="experience-item">
-          <h3>COSMIC & CMMI Consultant</h3>
-          <p>Consulting and training in software measurement, COSMIC functional size measurement, CMMI, and software project management.</p>
-        </div>
+        <figure class="training-photo">
+          <img
+            src="{{ '/images/teaching/training-2017.jpg' | relative_url }}"
+            alt="Professional COSMIC training, 2017">
+          <figcaption>Professional training, 2017</figcaption>
+        </figure>
 
-        <div class="experience-item">
-          <h3>Quality Engineer</h3>
-          <p>Experience in software quality assurance, process improvement, and software project management.</p>
-        </div>
+        <figure class="training-photo">
+          <img
+            src="{{ '/images/teaching/training-2016.jpg' | relative_url }}"
+            alt="Internal Management Process Training, 2016">
+          <figcaption>Internal Management Process Training, 2016</figcaption>
+        </figure>
 
-        <div class="experience-item">
-          <h3>Industry Background</h3>
-          <p>Professional experience across software measurement, estimation, quality management, consulting, and training.</p>
-        </div>
-
-        <a href="{{ '/experience/' | relative_url }}" class="experience-link">
-          View Professional Experience →
-        </a>
       </div>
+
+      <!-- Selected Organizations -->
+      <h3 class="experience-card__title">Selected Organizations</h3>
+      {% include section-clients.html %}
 
     </div>
+
+    <!-- Professional Experience -->
+    <div class="professional-experience" id="experience">
+      <span class="research-projects__eyebrow">Career</span>
+      <h2 class="research-projects__title">Professional Experience</h2>
+
+      <p class="experience-card__intro">
+        Around 10 years of industry experience in software measurement,
+        estimation, consulting, and project management.
+      </p>
+
+      <div class="experience-grid">
+
+        <div class="experience-card">
+          <h3 class="experience-card__title">COSMIC &amp; CMMI Consultant</h3>
+          <p>
+            Consulting and training in software measurement, COSMIC
+            functional size measurement, CMMI, and software project management.
+          </p>
+        </div>
+
+        <div class="experience-card">
+          <h3 class="experience-card__title">Quality Engineer</h3>
+          <p>
+            Experience in software quality assurance, process improvement,
+            and software project management.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
   </div>
 </section>
-<!-- end experience section -->
+
+<!-- Training photo lightbox -->
+<div class="training-lightbox" id="training-lightbox">
+  <button class="training-lightbox__close"
+          type="button"
+          aria-label="Close">×</button>
+
+  <img id="training-lightbox-image"
+       src=""
+       alt="Online COSMIC Training, 2022">
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const posterLink = document.querySelector('.training-poster-link');
+    const lightbox = document.getElementById('training-lightbox');
+    const lightboxImage = document.getElementById('training-lightbox-image');
+    const closeButton = document.querySelector('.training-lightbox__close');
+
+    if (posterLink && lightbox && lightboxImage && closeButton) {
+      posterLink.addEventListener('click', function(event) {
+        event.preventDefault();
+        lightboxImage.src = posterLink.getAttribute('href');
+        lightbox.classList.add('is-open');
+      });
+
+      closeButton.addEventListener('click', function() {
+        lightbox.classList.remove('is-open');
+      });
+
+      lightbox.addEventListener('click', function(event) {
+        if (event.target === lightbox) {
+          lightbox.classList.remove('is-open');
+        }
+      });
+    }
+  });
+</script>
+<!-- end teaching and experience section -->
