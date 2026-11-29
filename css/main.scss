@@ -3956,3 +3956,64 @@ body.home .hero.hero--academic {
   }
 }
 
+/* =========================================
+   FIX: Main section alignment
+   Align all homepage sections to same left edge
+   ========================================= */
+
+#teaching > .container,
+#experience > .container,
+#talks > .container,
+#research > .container,
+#publications > .container,
+#scholarships > .container,
+#services > .container,
+#cv > .container,
+#blog > .container {
+  width: calc(100% - 100px) !important;
+  max-width: 1500px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Remove nested indentation */
+#teaching .teaching-section,
+#teaching .teaching-section > *,
+#experience .professional-experience,
+#talks .talks-section,
+#scholarships .scholarship-section,
+#services .services-section {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* Align main titles and descriptions */
+#teaching .research-projects__eyebrow,
+#teaching .research-projects__title,
+#teaching .container > p,
+#experience .research-projects__eyebrow,
+#experience .research-projects__title,
+#experience .container > p,
+#talks .research-projects__eyebrow,
+#talks .research-projects__title {
+  margin-left: 0 !important;
+  text-align: left !important;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  #teaching > .container,
+  #experience > .container,
+  #talks > .container,
+  #research > .container,
+  #publications > .container,
+  #scholarships > .container,
+  #services > .container,
+  #cv > .container,
+  #blog > .container {
+    width: calc(100% - 40px) !important;
+  }
+}
+
