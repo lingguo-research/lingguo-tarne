@@ -3622,3 +3622,66 @@ html {
   }
 }
 
+/* =========================================
+   FOOTER - Deep Navy Ending
+   ========================================= */
+
+.footer {
+  background: #173B5E !important;
+  color: #FFFFFF !important;
+  padding: 55px 0 28px !important;
+  margin-top: 0 !important;
+  border-top: 4px solid #A9C6DE;
+}
+
+/* Footer headings and brand */
+
+.footer h2,
+.footer h3,
+.footer .logo,
+.footer .logo a {
+  color: #FFFFFF !important;
+}
+
+/* Footer text */
+
+.footer p,
+.footer li,
+.footer span {
+  color: #D5E3F0;
+}
+
+/* Footer links */
+
+.footer a {
+  color: #E4EFF8 !important;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.footer a:hover {
+  color: #FFFFFF !important;
+}
+
+/* Footer divider */
+
+.footer hr {
+  border-color: rgba(255, 255, 255, .2);
+}
+
+/* Copyright */
+
+.footer .copyright,
+.footer__copyright {
+  color: #B9CCDE !important;
+  font-size: 13px;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .footer {
+    padding: 40px 0 24px !important;
+  }
+}
+
