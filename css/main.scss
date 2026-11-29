@@ -3724,3 +3724,61 @@ html {
   }
 }
 
+/* =========================================
+   Align all main content sections consistently
+   ========================================= */
+
+/* Teaching */
+#teaching .container,
+#teaching .teaching-section {
+  width: 100% !important;
+  max-width: 1100px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: left !important;
+}
+
+#teaching .teaching-section {
+  padding-left: 0 !important;
+}
+
+/* Professional Experience */
+#experience > .container {
+  width: 100% !important;
+  max-width: 1100px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: left !important;
+}
+
+/* Prevent nested content from being indented */
+#teaching .teaching-section > *,
+#experience .container > * {
+  margin-left: 0;
+  text-align: left;
+}
+
+/* Consistent heading alignment */
+#teaching .research-projects__eyebrow,
+#teaching .research-projects__title,
+#experience .research-projects__eyebrow,
+#experience .research-projects__title {
+  text-align: left !important;
+}
+
+/* Paragraph width */
+#teaching p,
+#experience p {
+  max-width: 100%;
+  text-align: left !important;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  #teaching .container,
+  #experience > .container {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+}
+
