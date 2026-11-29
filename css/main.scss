@@ -2452,3 +2452,22 @@ a {
   }
 }
 
+/* Single-page navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+.home-section,
+#about,
+#research,
+#publications,
+#teaching,
+#talks,
+#experience,
+#scholarships,
+#cv,
+#services,
+#blog {
+  scroll-margin-top: 100px;
+}
+
