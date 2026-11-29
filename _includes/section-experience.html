@@ -4,6 +4,7 @@
 
     <!-- Teaching & Training -->
     <div class="teaching-section">
+
       <span class="research-projects__eyebrow">Teaching</span>
       <h2 class="research-projects__title">Teaching &amp; Training</h2>
 
@@ -86,16 +87,96 @@
 
       <!-- Selected Organizations -->
       <h3 class="experience-card__title">Selected Organizations</h3>
+
       {% include section-clients.html %}
 
     </div>
 
-<a href="{{ '/experience/' | relative_url }}"
-   class="experience-link">
-  View Detailed Professional Experience →
-</a>
+    <!-- Professional Experience -->
+    <div class="professional-experience" id="experience">
+
+      <span class="research-projects__eyebrow">Career</span>
+      <h2 class="research-projects__title">Professional Experience</h2>
+
+      <p class="experience-card__intro">
+        Around 10 years of professional experience in software measurement,
+        software estimation, consulting, quality management, and professional training.
+      </p>
+
+      <div class="professional-timeline">
+
+        <article class="professional-timeline__item">
+          <div class="professional-timeline__header">
+            <h3>Chair of the Certification Committee</h3>
+            <span>2026–Present</span>
+          </div>
+          <p class="professional-timeline__organization">
+            COSMIC · Committee Leadership
+          </p>
+          <p>
+            Leading the development and maintenance of COSMIC certification
+            examinations and contributing to the certification process.
+          </p>
+        </article>
+
+        <article class="professional-timeline__item">
+          <div class="professional-timeline__header">
+            <h3>Member, Measurement Practices Committee</h3>
+            <span>2026–Present</span>
+          </div>
+          <p class="professional-timeline__organization">
+            COSMIC · Measurement Standards
+          </p>
+          <p>
+            Contributing to the maintenance and improvement of COSMIC
+            measurement practices and official documentation.
+          </p>
+        </article>
+
+        <article class="professional-timeline__item">
+          <div class="professional-timeline__header">
+            <h3>Educational Simulator for Software Estimation Project</h3>
+            <span>2024–Present</span>
+          </div>
+          <p class="professional-timeline__organization">
+            COSMIC · Research &amp; Education
+          </p>
+          <p>
+            Contributing to the integration of COSMIC functional size
+            measurement and software estimation models into software engineering education.
+          </p>
+        </article>
+
+        <article class="professional-timeline__item">
+          <div class="professional-timeline__header">
+            <h3>COSMIC &amp; CMMI Consultant</h3>
+            <span>2016–2023</span>
+          </div>
+          <p>
+            Consulting and professional training in software measurement,
+            COSMIC functional size measurement, CMMI, software estimation,
+            and software project management.
+          </p>
+        </article>
+
+        <article class="professional-timeline__item">
+          <div class="professional-timeline__header">
+            <h3>Quality Engineer</h3>
+            <span>2013–2016</span>
+          </div>
+          <p>
+            Software quality assurance, process improvement,
+            and software project management.
+          </p>
+        </article>
 
       </div>
+
+      <a href="{{ '/experience/' | relative_url }}"
+         class="experience-link">
+        View Detailed Professional Experience →
+      </a>
+
     </div>
 
   </div>
@@ -103,6 +184,7 @@
 
 <!-- Training photo lightbox -->
 <div class="training-lightbox" id="training-lightbox">
+
   <button class="training-lightbox__close"
           type="button"
           aria-label="Close">×</button>
@@ -110,16 +192,19 @@
   <img id="training-lightbox-image"
        src=""
        alt="Online COSMIC Training, 2022">
+
 </div>
 
 <script>
   document.addEventListener('DOMContentLoaded', function() {
+
     const posterLink = document.querySelector('.training-poster-link');
     const lightbox = document.getElementById('training-lightbox');
     const lightboxImage = document.getElementById('training-lightbox-image');
     const closeButton = document.querySelector('.training-lightbox__close');
 
     if (posterLink && lightbox && lightboxImage && closeButton) {
+
       posterLink.addEventListener('click', function(event) {
         event.preventDefault();
         lightboxImage.src = posterLink.getAttribute('href');
@@ -135,7 +220,10 @@
           lightbox.classList.remove('is-open');
         }
       });
+
     }
+
   });
 </script>
+
 <!-- end teaching and experience section -->
