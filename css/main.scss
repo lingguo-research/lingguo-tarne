@@ -3400,3 +3400,93 @@ html {
   }
 }
 
+/* =========================================
+   Academic Editorial - Page Hero Refinement
+   ========================================= */
+
+.academic-page-hero {
+  min-height: 0 !important;
+  padding: 30px 42px !important;
+  margin-bottom: 28px !important;
+  border: 1px solid #DFE6EE !important;
+  border-radius: 12px !important;
+  background: #EAF1F8 !important;
+  box-shadow: none !important;
+}
+
+/* Remove oversized decorative circles */
+.academic-page-hero::before,
+.academic-page-hero::after {
+  display: none !important;
+}
+
+.academic-page-hero__content {
+  max-width: 900px;
+}
+
+.academic-page-hero__title {
+  font-size: 34px !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.035em;
+  color: #1F4E79 !important;
+}
+
+.academic-page-hero__line {
+  width: 44px;
+  height: 3px;
+  margin-top: 12px;
+  background: #1F4E79;
+}
+
+/* Smaller, quieter icon */
+.academic-page-hero__icon {
+  width: 54px !important;
+  height: 54px !important;
+  margin-left: 24px !important;
+  border-radius: 12px !important;
+  background: rgba(31, 78, 121, .07) !important;
+  color: #1F4E79 !important;
+}
+
+.academic-page-hero__icon i {
+  font-size: 25px !important;
+  color: #1F4E79 !important;
+}
+
+/* Blog archive spacing */
+.blog-archive {
+  padding-top: 12px !important;
+}
+
+.blog-archive__header {
+  margin: 0 auto 32px !important;
+  max-width: 900px;
+  text-align: left !important;
+}
+
+.blog-archive__header p {
+  margin: 0 !important;
+  color: #647386;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .academic-page-hero {
+    padding: 24px !important;
+  }
+
+  .academic-page-hero__title {
+    font-size: 28px !important;
+  }
+
+  .academic-page-hero__icon {
+    display: none !important;
+  }
+
+  .blog-archive__header {
+    margin-bottom: 24px !important;
+  }
+}
+
