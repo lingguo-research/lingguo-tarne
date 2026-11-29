@@ -13,9 +13,6 @@ color_scheme: auto
 
 menu_settings:
   menu_items:
-    - title: 'About'
-      url: '/#about'
-
     - title: 'Research'
       url: '/#research'
 
@@ -42,6 +39,7 @@ menu_settings:
 
     - title: 'CV'
       url: '/#cv'
+
 
 
 # Call to action button
