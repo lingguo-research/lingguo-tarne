@@ -1,25 +1,42 @@
-{% for post in site.projects %}
-  {% if post.featured == true %}
-    {% assign is-featured = true %}
-  {% endif %}
-{% endfor %}
 
-{% if is-featured == true %}
-<!-- begin featured-project -->
+<!-- begin research section -->
 <section class="section featured-project">
   <div class="container">
-
     <div class="section__inner">
 
-      <div class="research-projects__head">
-        <div>
-          <span class="research-projects__eyebrow">Research</span>
-          <h2 class="research-projects__title">Selected Research Projects</h2>
+      <!-- Research Overview -->
+      <div class="research-overview">
+        <div class="research-projects__head">
+          <div>
+            <span class="research-projects__eyebrow">Research</span>
+            <h2 class="research-projects__title">Research Interests</h2>
+          </div>
         </div>
 
-        <a href="{{ '/research/' | relative_url }}" class="research-projects__all">
-          View All Research →
-        </a>
+        <p class="research-overview__intro">
+          My research focuses on software measurement and software estimation,
+          with particular interests in COSMIC functional size measurement,
+          early software sizing, software size–effort relationships,
+          and software engineering education.
+        </p>
+
+        <div class="research-interests-card">
+          <div class="research-interest-item">Software Measurement</div>
+          <div class="research-interest-item">Software Estimation</div>
+          <div class="research-interest-item">COSMIC Functional Size Measurement</div>
+          <div class="research-interest-item">Early Software Sizing</div>
+          <div class="research-interest-item">Software Size–Effort Relationships</div>
+          <div class="research-interest-item">Software Engineering Education</div>
+          <div class="research-interest-item">Educational Games for Software Engineering</div>
+        </div>
+      </div>
+
+      <!-- Selected Research Projects -->
+      <div class="research-projects__head">
+        <div>
+          <span class="research-projects__eyebrow">Research Projects</span>
+          <h2 class="research-projects__title">Selected Research Projects</h2>
+        </div>
       </div>
 
       <div class="research-projects__grid">
@@ -34,11 +51,9 @@
             {% if project.image %}
             <a href="{{ project.url | relative_url }}"
                class="research-project-card__image">
-
-            <img
-     src="{{ project.image | relative_url }}"
-     alt="{{ project.title }}">
-
+              <img
+                src="{{ project.image | relative_url }}"
+                alt="{{ project.title }}">
             </a>
             {% endif %}
 
@@ -70,7 +85,6 @@
               </a>
 
             </div>
-
           </article>
 
           {% endif %}
@@ -79,8 +93,6 @@
       </div>
 
     </div>
-
   </div>
 </section>
-<!-- end featured-project -->
-{% endif %}
+<!-- end research section -->
