@@ -2763,3 +2763,74 @@ html {
   }
 }
 
+/* =========================================
+   FIX: Teaching / Clients excessive spacing
+   ========================================= */
+
+/* Remove excessive nested section spacing */
+.experience-section .clients {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.experience-section .clients .logos {
+  margin-top: 12px;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Keep the organization logos in a compact strip */
+.experience-section .logos__slider {
+  height: 70px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.experience-section .logos__inner {
+  align-items: center;
+  min-height: 70px;
+}
+
+.experience-section .logos__image {
+  height: 48px;
+}
+
+/* Reduce bottom spacing in experience section */
+.experience-section .container {
+  padding-bottom: 16px;
+}
+
+.experience-section .professional-experience {
+  margin-top: 24px;
+  padding-top: 0;
+}
+
+/* Detailed experience link */
+.experience-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 0;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.experience-link:focus {
+  outline: none;
+}
+
+.experience-link:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 4px;
+}
+
+/* Reduce space before Talks */
+.talks-section {
+  margin-top: 0;
+  padding-top: 0;
+  margin-bottom: 40px;
+}
+
