@@ -4120,3 +4120,113 @@ body:not(.home) .blog-archive__header {
   }
 }
 
+/* =========================================
+   HOMEPAGE — Alternating Section Backgrounds
+   ========================================= */
+
+/* Research — Light Blue */
+body.home #research {
+  background: #EAF1F8 !important;
+}
+
+/* Publications — White */
+body.home #publications {
+  background: #FFFFFF !important;
+}
+
+/* Teaching — Light Blue */
+body.home #teaching {
+  background: #EAF1F8 !important;
+}
+
+/* Talks — White */
+body.home #talks {
+  background: #FFFFFF !important;
+}
+
+/* Professional Experience — Light Blue */
+body.home #experience {
+  background: #EAF1F8 !important;
+}
+
+/* Scholarships — White */
+body.home #scholarships {
+  background: #FFFFFF !important;
+}
+
+/* Blog — Light Blue */
+body.home #blog {
+  background: #EAF1F8 !important;
+}
+
+/* Services — White */
+body.home #services {
+  background: #FFFFFF !important;
+}
+
+/* No gradients on these sections */
+body.home #research,
+body.home #publications,
+body.home #teaching,
+body.home #talks,
+body.home #experience,
+body.home #scholarships,
+body.home #blog,
+body.home #services {
+  background-image: none !important;
+}
+
+/* Consistent vertical spacing */
+body.home #research,
+body.home #publications,
+body.home #teaching,
+body.home #talks,
+body.home #experience,
+body.home #scholarships,
+body.home #blog,
+body.home #services {
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Scholarship card */
+body.home #scholarships .scholarship-card {
+  max-width: 900px;
+  padding: 28px 32px;
+  background: #FFFFFF;
+  border: 1px solid #DFE6EE;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(28, 55, 85, .045);
+}
+
+body.home #scholarships .scholarship-card h3 {
+  color: #1F4E79;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+body.home #scholarships .scholarship-card p {
+  color: #263445;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  body.home #research,
+  body.home #publications,
+  body.home #teaching,
+  body.home #talks,
+  body.home #experience,
+  body.home #scholarships,
+  body.home #blog,
+  body.home #services {
+    padding-top: 44px !important;
+    padding-bottom: 44px !important;
+  }
+
+  body.home #scholarships .scholarship-card {
+    padding: 22px;
+  }
+}
+
