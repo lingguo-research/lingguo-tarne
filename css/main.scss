@@ -2471,3 +2471,140 @@ html {
   scroll-margin-top: 100px;
 }
 
+/* =========================================
+   Single-page academic layout refinement
+   ========================================= */
+
+/* 1. Consistent section heading typography */
+.research-projects__title,
+.publications .section__title {
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+/* Consistent section eyebrow */
+.research-projects__eyebrow {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+
+/* 2. Consistent subsection headings */
+.home-section h3,
+.experience-section h3,
+.talks-section > .container > h3 {
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+/* 3. Publications spacing */
+.publications {
+  margin-top: 0;
+  margin-bottom: 36px;
+}
+
+.publications .section__inner {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.publications .section__info {
+  margin-bottom: 18px;
+}
+
+.publications .section__info h3 {
+  margin-top: 22px;
+  margin-bottom: 14px;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+/* 4. Publication cards */
+.publications__list {
+  gap: 12px;
+}
+
+.publication-item {
+  gap: 20px;
+  padding: 20px 22px;
+  border-radius: 12px;
+}
+
+.publication-item__title {
+  margin-bottom: 8px;
+  font-size: 21px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.publication-item__year {
+  font-size: 17px;
+}
+
+.publication-item__authors {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.publication-item__venue {
+  font-size: 13px;
+}
+
+/* 5. Reduce excessive spacing between homepage sections */
+html {
+  scroll-behavior: smooth;
+}
+
+#about,
+#research,
+#publications,
+#teaching,
+#talks,
+#experience,
+#scholarships,
+#cv,
+#services,
+#blog {
+  scroll-margin-top: 100px;
+}
+
+/* Remove unnecessary extra spacing around Research */
+.featured-project {
+  padding-top: 12px;
+  padding-bottom: 24px;
+}
+
+/* 6. Keep content width consistent */
+.home-section > .container,
+.experience-section > .container,
+.talks-section > .container {
+  width: 100%;
+}
+
+/* 7. Mobile typography */
+@media (max-width: 800px) {
+  .research-projects__title,
+  .publications .section__title {
+    font-size: 26px;
+  }
+
+  .publication-item {
+    padding: 18px;
+  }
+
+  .publication-item__title {
+    font-size: 19px;
+  }
+
+  .publications .section__info h3 {
+    font-size: 19px;
+  }
+}
+
