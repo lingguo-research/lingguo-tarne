@@ -2663,3 +2663,103 @@ html {
   }
 }
 
+/* =========================================
+   GLOBAL TYPOGRAPHY SYSTEM
+   ========================================= */
+
+/* Main section headings */
+.research-projects__title,
+.publications .section__title {
+  font-size: 30px !important;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0;
+}
+
+/* Section subtitles */
+.home-section h3,
+.experience-section h3,
+.talks-section > .container > h3 {
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+/* Card headings */
+.experience-card__title,
+.research-project-card__title,
+.publication-item__title,
+.translation-card__content h3 {
+  font-size: 19px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+/* Talk titles */
+.talk-card__content h2 {
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+/* Publication titles */
+.publication-item__title {
+  font-size: 20px;
+}
+
+/* Body text */
+.home-section p,
+.experience-section p,
+.talks-section p,
+.publications p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Image captions */
+.training-photo figcaption {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Eyebrow labels */
+.research-projects__eyebrow {
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: .07em;
+}
+
+/* Mobile typography */
+@media (max-width: 800px) {
+
+  .research-projects__title,
+  .publications .section__title {
+    font-size: 26px !important;
+  }
+
+  .home-section h3,
+  .experience-section h3,
+  .talks-section > .container > h3 {
+    font-size: 20px;
+  }
+
+  .experience-card__title,
+  .research-project-card__title,
+  .publication-item__title,
+  .translation-card__content h3 {
+    font-size: 18px;
+  }
+
+  .talk-card__content h2 {
+    font-size: 20px;
+  }
+
+  .home-section p,
+  .experience-section p,
+  .talks-section p,
+  .publications p {
+    font-size: 15px;
+  }
+}
+
