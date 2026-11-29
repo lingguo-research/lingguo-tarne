@@ -2608,3 +2608,58 @@ html {
   }
 }
 
+/* Training photo gallery: three columns */
+.training-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  margin-top: 24px;
+}
+
+.training-photo {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.training-photo img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.training-photo--poster img {
+  object-fit: contain;
+  background: #f3f4f6;
+}
+
+.training-photo figcaption {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-alt-color);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .training-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .training-gallery {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .training-photo img {
+    height: auto;
+    max-height: 360px;
+  }
+}
+
