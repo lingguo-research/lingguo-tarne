@@ -3,7 +3,7 @@
 
 {% include head.html %}
 
-<body>
+<body class="{% if page.url == '/' %}home{% else %}inner-page{% endif %}">
   {% if site.data.settings.google_analytics %}
     {% include google-analytics.html %}
   {% endif %}
