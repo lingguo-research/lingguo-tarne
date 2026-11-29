@@ -38,7 +38,7 @@ menu_settings:
       url: '/#services'
 
     - title: 'CV'
-      url: '/#cv'
+      url: '/cv'
 
 
 
