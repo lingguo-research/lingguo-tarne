@@ -3782,3 +3782,60 @@ html {
   }
 }
 
+/* =========================================
+   CONTINUOUS BRAND GRADIENT
+   Header + About Hero
+   ========================================= */
+
+:root {
+  --brand-gradient: linear-gradient(
+    110deg,
+    #FFF5E6 0%,
+    #EEF3E5 34%,
+    #E4F0F3 67%,
+    #EEEAF8 100%
+  );
+}
+
+/* One continuous gradient behind both areas */
+body {
+  background:
+    linear-gradient(
+      to bottom,
+      #FFF5E6 0%,
+      #EEF3E5 180px,
+      #E4F0F3 380px,
+      #EEEAF8 620px,
+      #FFFFFF 760px
+    ) no-repeat !important;
+  background-color: #FFFFFF !important;
+}
+
+/* Header: transparent, no visible separator */
+.header {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* About hero: transparent, sharing body background */
+.hero.hero--academic {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  margin-top: 0 !important;
+}
+
+/* Remove horizontal separators */
+.header::after,
+.hero.hero--academic::before {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Keep navigation panel white */
+.header__inner,
+.main-nav__box {
+  background: #FFFFFF !important;
+}
+
