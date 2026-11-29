@@ -10,28 +10,39 @@ color_scheme: auto
 
 #-------------------------------
 # Navigation Settings
+
 menu_settings:
   menu_items:
-    - title: 'Home'
-      url: '/'
+    - title: 'About'
+      url: '/#about'
+
     - title: 'Research'
-      url: '/research/'
+      url: '/#research'
+
     - title: 'Publications'
-      url: '/publications/'
+      url: '/#publications'
+
     - title: 'Teaching'
-      url: '/teaching/'
+      url: '/#teaching'
+
     - title: 'Talks'
-      url: '/talks/'
+      url: '/#talks'
+
     - title: 'Experience'
-      url: '/experience/'
+      url: '/#experience'
+
     - title: 'Scholarships'
-      url: '/scholarships/'
+      url: '/#scholarships'
+
     - title: 'Blog'
-      url: '/blog/'
+      url: '/#blog'
+
     - title: 'Services'
-      url: '/services/'  
+      url: '/#services'
+
     - title: 'CV'
-      url: '/cv/'
+      url: '/#cv'
+
 
 # Call to action button
 cta_button:
