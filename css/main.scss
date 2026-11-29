@@ -3099,3 +3099,304 @@ html {
   }
 }
 
+/* =====================================================
+   HOMEPAGE DESIGN SYSTEM
+   Modern Academic Editorial | Blue & White
+   ===================================================== */
+
+:root {
+  --home-navy: #1F4E79;
+  --home-blue-bg: #EAF1F8;
+  --home-white: #FFFFFF;
+  --home-soft-bg: #F5F7FA;
+  --home-border: #DFE6EE;
+  --home-text: #263445;
+  --home-muted: #647386;
+}
+
+/* -----------------------------------------------------
+   1. Alternating section backgrounds
+   ----------------------------------------------------- */
+
+/* White sections */
+#about,
+#publications,
+#talks,
+#cv,
+#blog {
+  background-color: var(--home-white) !important;
+}
+
+/* Light blue sections */
+#research,
+#teaching,
+#scholarships,
+#services {
+  background-color: var(--home-blue-bg) !important;
+}
+
+/* Teaching and Professional Experience share one section */
+.experience-section {
+  background-color: var(--home-blue-bg) !important;
+}
+
+/* Talks section */
+.talks-section {
+  background-color: var(--home-white) !important;
+}
+
+/* Make section backgrounds consistent */
+#about,
+#research,
+#publications,
+#teaching,
+#talks,
+#scholarships,
+#cv,
+#services,
+#blog,
+.experience-section,
+.talks-section {
+  box-sizing: border-box;
+  padding-top: 64px;
+  padding-bottom: 64px;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Keep content centered and readable */
+#about > .container,
+#research > .container,
+#publications > .container,
+#scholarships > .container,
+#cv > .container,
+#services > .container,
+#blog > .container,
+.experience-section > .container,
+.talks-section > .container {
+  width: 100%;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* -----------------------------------------------------
+   2. Unified section headings
+   ----------------------------------------------------- */
+
+.research-projects__title,
+.publications .section__title,
+#scholarships .research-projects__title,
+#cv .research-projects__title,
+#services .research-projects__title {
+  color: var(--home-navy) !important;
+  font-size: 30px !important;
+  line-height: 1.25 !important;
+  font-weight: 650 !important;
+  letter-spacing: -0.025em;
+  margin-bottom: 22px;
+}
+
+.research-projects__eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--home-navy) !important;
+  font-size: 12px !important;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+/* Subsection headings */
+.home-section h3,
+.experience-section h3,
+.talks-section h3,
+#services .services-subtitle {
+  color: var(--home-navy);
+  font-size: 21px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+/* -----------------------------------------------------
+   3. Unified body text
+   ----------------------------------------------------- */
+
+.home-section p,
+.experience-section p,
+.talks-section p {
+  color: var(--home-text);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* -----------------------------------------------------
+   4. White cards on both backgrounds
+   ----------------------------------------------------- */
+
+.research-project-card,
+.publication-item,
+.experience-card,
+.talk-card,
+.scholarship-card,
+.cv-card,
+.cv-intro-card,
+#services .service-card,
+#services .services-advantage {
+  box-sizing: border-box;
+  background: var(--home-white) !important;
+  border: 1px solid var(--home-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 5px 18px rgba(28, 55, 85, .045) !important;
+}
+
+/* Consistent hover: subtle, not exaggerated */
+.research-project-card,
+.publication-item,
+.experience-card,
+.talk-card,
+.scholarship-card,
+.cv-card,
+.cv-intro-card,
+#services .service-card,
+#services .services-advantage {
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.research-project-card:hover,
+.publication-item:hover,
+.experience-card:hover,
+.talk-card:hover,
+.cv-card:hover,
+#services .service-card:hover,
+#services .services-advantage:hover {
+  border-color: #B8CADD !important;
+  box-shadow: 0 8px 24px rgba(28, 55, 85, .075) !important;
+  transform: none !important;
+}
+
+/* -----------------------------------------------------
+   5. Services visual refinement
+   ----------------------------------------------------- */
+
+#services .services-intro {
+  max-width: 900px;
+}
+
+#services .service-card {
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 28px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+#services .service-card__image {
+  width: 210px;
+  height: 155px;
+  border-radius: 10px;
+  background: var(--home-soft-bg);
+}
+
+#services .service-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#services .service-card__content h3 {
+  color: var(--home-navy);
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+#services .services-advantage {
+  padding: 22px;
+}
+
+#services .services-advantage h4 {
+  color: var(--home-navy);
+}
+
+#services .services-contact {
+  background: #DCE8F3;
+  border: 1px solid #D0DFEC;
+  border-radius: 14px;
+  padding: 30px;
+}
+
+/* -----------------------------------------------------
+   6. Links and buttons
+   ----------------------------------------------------- */
+
+.home-section a,
+.experience-section a,
+.talks-section a {
+  color: var(--home-navy);
+}
+
+.home-section a:hover,
+.experience-section a:hover,
+.talks-section a:hover {
+  color: #123653;
+}
+
+.home-section .button,
+#services .button {
+  background: var(--home-navy);
+  border-color: var(--home-navy);
+  color: #FFFFFF !important;
+}
+
+/* -----------------------------------------------------
+   7. Mobile spacing and typography
+   ----------------------------------------------------- */
+
+@media (max-width: 800px) {
+  #about,
+  #research,
+  #publications,
+  #teaching,
+  #talks,
+  #scholarships,
+  #cv,
+  #services,
+  #blog,
+  .experience-section,
+  .talks-section {
+    padding-top: 44px;
+    padding-bottom: 44px;
+  }
+
+  .research-projects__title,
+  .publications .section__title {
+    font-size: 26px !important;
+  }
+
+  #services .service-card {
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 18px;
+    padding: 18px;
+  }
+
+  #services .service-card__image {
+    width: 180px;
+    height: 135px;
+  }
+}
+
+@media (max-width: 600px) {
+  #services .service-card {
+    grid-template-columns: 1fr;
+  }
+
+  #services .service-card__image {
+    width: 100%;
+    height: 190px;
+  }
+
+  #services .services-advantages {
+    grid-template-columns: 1fr;
+  }
+}
+
