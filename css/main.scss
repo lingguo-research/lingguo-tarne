@@ -2834,3 +2834,78 @@ html {
   margin-bottom: 40px;
 }
 
+/* Professional Experience Timeline */
+
+.professional-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 24px;
+}
+
+.professional-timeline__item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.professional-timeline__item:first-child {
+  padding-top: 0;
+}
+
+.professional-timeline__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.professional-timeline__header h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.professional-timeline__header span {
+  flex-shrink: 0;
+  font-size: 14px;
+  color: var(--text-alt-color);
+}
+
+.professional-timeline__item p {
+  margin: 6px 0 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-alt-color);
+}
+
+.professional-timeline__item .professional-timeline__organization {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.professional-timeline__item:last-child {
+  border-bottom: none;
+}
+
+.experience-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-decoration: none !important;
+}
+
+.experience-link:hover {
+  transform: translateX(3px);
+}
+
+@media (max-width: 600px) {
+  .professional-timeline__header {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
