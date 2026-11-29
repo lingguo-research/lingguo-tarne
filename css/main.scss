@@ -4331,3 +4331,22 @@ body.home #scholarships .scholarship-card p {
     font-size: 20px;
   }
 }
+/* About — Service Pricing Link */
+
+.hero__service-link {
+  margin-top: 10px !important;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hero__service-link a {
+  color: #28577F !important;
+  text-decoration: none;
+  border-bottom: 1px solid #9DB6CC;
+  padding-bottom: 2px;
+}
+
+.hero__service-link a:hover {
+  color: #173B5E !important;
+  border-bottom-color: #173B5E;
+}
