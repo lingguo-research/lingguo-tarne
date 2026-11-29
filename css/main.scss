@@ -3490,3 +3490,60 @@ html {
   }
 }
 
+/* =========================================
+   BRAND GRADIENT
+   Header + Homepage About Hero
+   ========================================= */
+
+:root {
+  --brand-gradient: linear-gradient(
+    110deg,
+    #FFF5E6 0%,
+    #EEF3E5 34%,
+    #E4F0F3 67%,
+    #EEEAF8 100%
+  );
+}
+
+/* Top navigation background */
+
+.header {
+  background: var(--brand-gradient) !important;
+}
+
+/* Keep the navigation itself white */
+
+.header__inner,
+.main-nav__box {
+  background: #FFFFFF;
+  border-radius: 22px;
+}
+
+/* Homepage first section - About */
+
+.hero.hero--academic {
+  background: var(--brand-gradient) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Remove conflicting old decorative backgrounds */
+
+.hero.hero--academic::before,
+.hero.hero--academic::after {
+  background: transparent;
+}
+
+/* Keep the portrait clean and prominent */
+
+.hero__academic-avatar img {
+  object-fit: cover;
+}
+
+/* Header and hero share the same visual identity */
+
+.header,
+.hero.hero--academic {
+  background-image: var(--brand-gradient) !important;
+}
+
